@@ -1,0 +1,89 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\trade\\source\\repos\\MachineRentalAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1352B6E6-C671-43DE-BB8A-2D2F7D8DAD89}|MachineRentalAPI\\MachineRentalAPI.csproj|c:\\users\\trade\\source\\repos\\machinerentalapi\\machinerentalapi\\controllers\\machinecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1352B6E6-C671-43DE-BB8A-2D2F7D8DAD89}|MachineRentalAPI\\MachineRentalAPI.csproj|solutionrelative:machinerentalapi\\controllers\\machinecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1352B6E6-C671-43DE-BB8A-2D2F7D8DAD89}|MachineRentalAPI\\MachineRentalAPI.csproj|c:\\users\\trade\\source\\repos\\machinerentalapi\\machinerentalapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1352B6E6-C671-43DE-BB8A-2D2F7D8DAD89}|MachineRentalAPI\\MachineRentalAPI.csproj|solutionrelative:machinerentalapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1352B6E6-C671-43DE-BB8A-2D2F7D8DAD89}|MachineRentalAPI\\MachineRentalAPI.csproj|c:\\users\\trade\\source\\repos\\machinerentalapi\\machinerentalapi\\models\\machine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1352B6E6-C671-43DE-BB8A-2D2F7D8DAD89}|MachineRentalAPI\\MachineRentalAPI.csproj|solutionrelative:machinerentalapi\\models\\machine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1352B6E6-C671-43DE-BB8A-2D2F7D8DAD89}|MachineRentalAPI\\MachineRentalAPI.csproj|c:\\users\\trade\\source\\repos\\machinerentalapi\\machinerentalapi\\data\\machinedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1352B6E6-C671-43DE-BB8A-2D2F7D8DAD89}|MachineRentalAPI\\MachineRentalAPI.csproj|solutionrelative:machinerentalapi\\data\\machinedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\trade\\source\\repos\\MachineRentalAPI\\MachineRentalAPI\\Program.cs",
+              "RelativeDocumentMoniker": "MachineRentalAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\trade\\source\\repos\\MachineRentalAPI\\MachineRentalAPI\\Program.cs",
+              "RelativeToolTip": "MachineRentalAPI\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAA1AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T08:20:53.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MachineController.cs",
+              "DocumentMoniker": "C:\\Users\\trade\\source\\repos\\MachineRentalAPI\\MachineRentalAPI\\Controllers\\MachineController.cs",
+              "RelativeDocumentMoniker": "MachineRentalAPI\\Controllers\\MachineController.cs",
+              "ToolTip": "C:\\Users\\trade\\source\\repos\\MachineRentalAPI\\MachineRentalAPI\\Controllers\\MachineController.cs",
+              "RelativeToolTip": "MachineRentalAPI\\Controllers\\MachineController.cs",
+              "ViewState": "AQIAABMAAAAAAAAAAAAQwAkAAAAzAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T06:41:57.047Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MachineData.cs",
+              "DocumentMoniker": "C:\\Users\\trade\\source\\repos\\MachineRentalAPI\\MachineRentalAPI\\Data\\MachineData.cs",
+              "RelativeDocumentMoniker": "MachineRentalAPI\\Data\\MachineData.cs",
+              "ToolTip": "C:\\Users\\trade\\source\\repos\\MachineRentalAPI\\MachineRentalAPI\\Data\\MachineData.cs",
+              "RelativeToolTip": "MachineRentalAPI\\Data\\MachineData.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T06:36:26.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Machine.cs",
+              "DocumentMoniker": "C:\\Users\\trade\\source\\repos\\MachineRentalAPI\\MachineRentalAPI\\Models\\Machine.cs",
+              "RelativeDocumentMoniker": "MachineRentalAPI\\Models\\Machine.cs",
+              "ToolTip": "C:\\Users\\trade\\source\\repos\\MachineRentalAPI\\MachineRentalAPI\\Models\\Machine.cs",
+              "RelativeToolTip": "MachineRentalAPI\\Models\\Machine.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T06:33:07.884Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
